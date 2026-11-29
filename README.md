@@ -72,16 +72,16 @@
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
 | [Project One](https://github.com/RupeshRautttt/C-projects) | Short description of what it does | `C Fundamentals on how 2D Array Space Management and Manipulation Takes place using pointers`  |
-| [Project Two](https://github.com/RupeshRautttt/project-two) | Short description of what it does | `React` `Node.js` |
-| [Project Three](https://github.com/RupeshRautttt/project-three) | Short description of what it does | `JavaScript` |
+| [Project Two](https://github.com/RupeshRautttt/eCommerce-Website) | Short description of what it does | `HTML` `CSS` `JS` |
+| [Project Three](https://github.com/RupeshRautttt/Library-Management-System) | Short description of what it does |`MySQL` `Python` `HTML` `CSS` `JavaScript` |
 
 ---
 
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rupesh-raut-471464332/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rupeshraut062006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
