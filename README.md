@@ -71,7 +71,7 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [Project One](https://github.com/RupeshRautttt/project-one) | Short description of what it does | `Python` `Flask` |
+| [Project One](https://github.com/RupeshRautttt/C-projects) | Short description of what it does | `C Fundamentals on how 2D Array Space Management and Manipulation Takes place using pointers`  |
 | [Project Two](https://github.com/RupeshRautttt/project-two) | Short description of what it does | `React` `Node.js` |
 | [Project Three](https://github.com/RupeshRautttt/project-three) | Short description of what it does | `JavaScript` |
 
