@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Rupesh 👋</h1>
 
 <p align="center">
-  <em>[Your role, e.g. Aspiring Full-Stack Developer | Student | Tech Enthusiast]</em>
+  <em>Aspiring Full-Stack Developer</em>
 </p>
 
 <p align="center">
